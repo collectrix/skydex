@@ -69,6 +69,22 @@ reproduce:
       label: "Pairs of the whole list below each limit of separation times distance"
     - path: findings/code/slowpokes-ii-pairs-gaia-dr4/check.py
       label: "Recomputes the verdicts and counts (Python with numpy, a few seconds)"
+    - path: findings/code/slowpokes-ii-pairs-gaia-dr4/check_range.py
+      label: "Recomputes the 55 to 62 per cent range for the whole list (Python with numpy, a few seconds)"
+    - path: findings/code/slowpokes-ii-pairs-gaia-dr4/whole_list_1.csv
+      label: "The whole list: separation, distance, printed probability, brightness and colour (part 1 of 6)"
+    - path: findings/code/slowpokes-ii-pairs-gaia-dr4/whole_list_2.csv
+      label: "The whole list: separation, distance, printed probability, brightness and colour (part 2 of 6)"
+    - path: findings/code/slowpokes-ii-pairs-gaia-dr4/whole_list_3.csv
+      label: "The whole list: separation, distance, printed probability, brightness and colour (part 3 of 6)"
+    - path: findings/code/slowpokes-ii-pairs-gaia-dr4/whole_list_4.csv
+      label: "The whole list: separation, distance, printed probability, brightness and colour (part 4 of 6)"
+    - path: findings/code/slowpokes-ii-pairs-gaia-dr4/whole_list_5.csv
+      label: "The whole list: separation, distance, printed probability, brightness and colour (part 5 of 6)"
+    - path: findings/code/slowpokes-ii-pairs-gaia-dr4/whole_list_6.csv
+      label: "The whole list: separation, distance, printed probability, brightness and colour (part 6 of 6)"
+    - path: findings/code/slowpokes-ii-pairs-gaia-dr4/pairs_colours.csv
+      label: "Brightness and colour of the pairs in the three pair tables"
   data_inputs: "VizieR J/AJ/150/57 (table 3), read at the IDIA mirror (vizier.idia.ac.za) on 2027-01-01; Gaia DR4 and DR3 source tables (ESA Gaia archive); DESI DR1 stellar velocities (Milky Way Survey catalogue)"
 credit:
   observed_by: "Sloan Digital Sky Survey, ESA Gaia and DESI"
@@ -122,6 +138,7 @@ Two stars that look close together may circle each other, or may lie far apart a
 **The sample.** We drew 10,000 pairs at random and looked for both stars in DR4. We kept the 4,540 whose DR4 errors were small enough, judged without seeing distances or motions. The rule was then written down and run once. It set aside 222 more, mostly for a weak parallax.
 
 **The rule.** A pair matches if the parallaxes agree within 3 errors and the speeds across the sky differ by less than 2 km/s plus the escape speed for two solar masses, with an allowance for errors. It does not match if the parallaxes differ by more than 5 errors and 5 per cent, or if the speed is over that limit by a further 5 km/s. Errors were multiplied by RUWE where that is above 1.
+**The range.** `check_range.py` weights the tested pairs to the whole list in several ways: by separation alone it gives the low end, 55 per cent, and a logistic fit in separation, distance, printed probability, i magnitude and r-z colour, applied to every pair of the list, gives the high end, 62 per cent.
 
 ## Results
 
@@ -156,3 +173,4 @@ The last two checks, the equal pairs beyond 4 arcsec and the rule below were add
 ## Corrections
 
 - 2 January 2027: In the claim, "For the whole list we estimate 55 to 62 per cent." now reads "The strict test decides 4,263 of the 10,000 sampled pairs, so the share for the whole list is an estimate from weighting and a looser test: 55 to 62 per cent." The numbers are unchanged.
+- 2 January 2027: Added the script and data behind the 55 to 62 per cent range. No number changes.
