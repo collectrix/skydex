@@ -2,7 +2,7 @@
 id: slowpokes-ii-pairs-gaia-dr4
 name: "Gaia DR4: 1,953 of 4,318 Tested SLoWPoKES-II Star Pairs Do Not Move Together"
 short_description: "Tested share of unrelated pairs: 46%, and 2% within 2 arcsec but 91% beyond 12"
-claim: "SLoWPoKES-II (Dhital et al. 2015) lists 105,537 wide pairs of stars found from position, brightness and colour. We drew 10,000 at random and tested the 4,318 that Gaia DR4 measures well enough. In 2,310 both stars agree in distance and in motion across the sky, in 1,953 they do not, and 55 are unclear. Of the 1,953, all but 2 fail on motion; the distances alone are seldom sharp enough to decide. The share is 46 per cent of the clear cases, and it depends mostly on separation: 2 per cent below 2 arcsec, 13 at 2 to 4, 46 at 4 to 8, 81 at 8 to 12 and 91 beyond. The mean printed probability of chance alignment of the same pairs is 2.3 per cent. Velocities from DESI spectra support the verdicts, and star counts around the pairs lead to a similar share of unrelated pairs. For the whole list we estimate 55 to 62 per cent. Pairs whose separation times printed distance is below 2,750 au (a fifth of the list) are safer: 10 per cent do not match, and 15 per cent of pairs not used to set that limit. Moving together does not prove that two stars are bound."
+claim: "SLoWPoKES-II (Dhital et al. 2015) lists 105,537 wide pairs of stars found from position, brightness and colour. We drew 10,000 at random and tested the 4,318 that Gaia DR4 measures well enough. In 2,310 both stars agree in distance and in motion across the sky, in 1,953 they do not, and 55 are unclear. Of the 1,953, all but 2 fail on motion; the distances alone are seldom sharp enough to decide. The share is 46 per cent of the clear cases, and it depends mostly on separation: 2 per cent below 2 arcsec, 13 at 2 to 4, 46 at 4 to 8, 81 at 8 to 12 and 91 beyond. The mean printed probability of chance alignment of the same pairs is 2.3 per cent. Velocities from DESI spectra support the verdicts, and star counts around the pairs lead to a similar share of unrelated pairs. The strict test decides 4,263 of the 10,000 sampled pairs, so the share for the whole list is an estimate from weighting and a looser test: 55 to 62 per cent. Pairs whose separation times printed distance is below 2,750 au (a fifth of the list) are safer: 10 per cent do not match, and 15 per cent of pairs not used to set that limit. Moving together does not prove that two stars are bound."
 claim_type: audit
 kind: catalogue-test
 uat:
@@ -152,3 +152,7 @@ The last two checks, the equal pairs beyond 4 arcsec and the rule below were add
 - Only the main table was tested, not those of very-low-mass stars, white dwarfs and subdwarfs.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: In the claim, "For the whole list we estimate 55 to 62 per cent." now reads "The strict test decides 4,263 of the 10,000 sampled pairs, so the share for the whole list is an estimate from weighting and a looser test: 55 to 62 per cent." The numbers are unchanged.
