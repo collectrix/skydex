@@ -39,7 +39,7 @@ summary_rows:
     dim: "the same 52 stars in each, also labelled B1950; counted once, with the 1975 file"
   - label: "Astron ultraviolet logs (III/280 logs, logg)"
     value: "1 to 21 arcmin"
-    dim: "193 rows; 1975 numbers labelled B1950. 165 of 171 compared lie within 2.5 arcmin under 1975, 15 under the label (all of them SN 1987A, where the two nearly agree)"
+    dim: "193 rows; 1975 numbers labelled B1950. 186 of 192 compared lie within 2.5 arcmin under 1975, 15 under the label (all of them SN 1987A, where the two nearly agree)"
   - label: "Warm IRAS stars and far-infrared sources (J/ApJS/158/139 table5, table6)"
     value: "16 to 41 arcmin"
     dim: "41 sources; 1950 numbers labelled J2000"
@@ -197,7 +197,7 @@ The four tables added on 2 January were found in a further pass of the same test
 | II/197/table1 | 189 | J2000 | 1950 | 0 of 132 | 109 |
 | J/A+AS/89/311/rad_strs | 221 | B1950 | 2000 | 0 of 207 | 206 |
 | I/143/fk4_1955, 1960, 1965, 1970 | 52 each | B1950 | the year in the name | 0 of 51 each | 51 each |
-| III/280/logs | 159 rows | B1950 | 1975 | 15 of 137 | 134 |
+| III/280/logs | 159 rows | B1950 | 1975 | 15 of 158 | 155 |
 | III/280/logg | 34 rows | B1950 | 1975 | 0 of 34 | 31 |
 | J/ApJS/158/139/table5 | 10 | J2000 | 1950 | 0 of 10 | 10 |
 | J/ApJS/158/139/table6 | 31 | J2000 | 1950 | 0 of 10 | 9 |
@@ -234,7 +234,7 @@ Anyone who matches these tables by VizieR's J2000 position, or converts the colu
 - The wider test covers tables with names that SIMBAD knows, mostly from papers up to 2001. Others with the same fault may remain.
 - Other tables of III/280 (nebulae, background, comets) carry the same wording. We did not count them: their objects are too wide or have no fixed names for this test.
 - For 21 sources of table6 the article names nothing to compare with; they share the column heading. Radio counts alone would not settle it. A FIRST source lies within 90 arcsec of 7 of the 31 under 1950 (the article found 8), of 3 under J2000, and of 3.6 on average when the 1950 places are shifted by 6 or 12 arcminutes.
-- 22 rows of `logs` were not matched to a SIMBAD object by name.
+- 1 row of `logs`, named ANON, was not matched to a SIMBAD object by name.
 - The chart shows the first three catalogues only.
 
 ## Related entries
@@ -245,3 +245,4 @@ On signs and coordinates in catalogue tables: [star catalogues near the equator]
 ## Corrections
 
 - 2 January 2027: Added four tables with the same kind of fault: III/280 `logs` and `logg`, and J/ApJS/158/139 `table5` and `table6`. The count rises from 1,926 to 2,048 and the title and claim change with it. The earlier tables and numbers are unchanged.
+- 2 January 2027: Matched 21 more rows of III/280 `logs` to SIMBAD by variable-star name and added their positions to `added_rows.csv`. The rows not matched change from 22 to 1, "165 of 171 compared" to 186 of 192, and in the results table "15 of 137" to 15 of 158 and "134" to 155. The count of 2,048 is unchanged.
