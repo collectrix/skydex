@@ -1,11 +1,11 @@
 ---
 id: wrong-equinox-star-tables
-name: "1,926 Stars, Betelgeuse and Cygnus X-1 Among Them, Are Placed Up to 42 Arcminutes Off in Three VizieR Catalogues"
+name: "2,048 Stars and Other Objects, Betelgeuse and Cygnus X-1 Among Them, Are Placed Up to 42 Arcminutes Off in Five VizieR Catalogues"
 short_description: "Positions of 1950, 1975 and 2000 that carry the label of another equinox"
-claim: "VizieR gives three star catalogues the wrong equinox, so the J2000 positions it computes for 1,926 stars are off by 0.6 to 42 arcminutes. The FK4 file for 1975 (I/143, 1,535 stars) has columns labelled B1950, though its title says 1975, the Perseus photometry II/197 (189 stars, 1950 numbers) is labelled J2000, and the Bordeaux radio stars J/A+AS/89/311 (221 stars, 2000 numbers) are labelled B1950. In each table every checked star misses its place under the label. Read at the right equinox, 1,814 of 1,862 agree with SIMBAD to within seconds of arc. The listed numbers themselves are good and only the label needs to change."
+claim: "VizieR gives tables of five catalogues the wrong equinox, so the J2000 positions it computes for 2,048 stars and other objects are off by 0.6 to 42 arcminutes. The FK4 file for 1975 (I/143, 1,535 stars) has columns labelled B1950, though its title says 1975, the Perseus photometry II/197 (189 stars, 1950 numbers) is labelled J2000, and the Bordeaux radio stars J/A+AS/89/311 (221 stars, 2000 numbers) are labelled B1950. In these three tables every checked star misses its place under the label. Read at the right equinox, 1,814 of 1,862 agree with SIMBAD to within seconds of arc. The Astron ultraviolet logs (III/280, 1975 numbers labelled B1950) and two tables of stellar and far-infrared sources (J/ApJS/158/139, 1950 numbers labelled J2000) have the same kind of fault. In these tables the label needs to change."
 claim_type: audit
 kind: literature-correction
-batch_count: 1926
+batch_count: 2048
 uat:
   - "Astronomy databases"
   - "Equinox"
@@ -19,6 +19,8 @@ identifiers:
   - "VizieR I/143"
   - "VizieR II/197"
   - "VizieR J/A+AS/89/311"
+  - "VizieR III/280"
+  - "VizieR J/ApJS/158/139"
   - "1963VeARI..10....1F"
   - "1993BaltA...2..214C"
   - "1991A&AS...89..311R"
@@ -35,6 +37,12 @@ summary_rows:
   - label: "FK4 polar files for 1955, 1960, 1965, 1970"
     value: "1 to 9 arcmin"
     dim: "the same 52 stars in each, also labelled B1950; counted once, with the 1975 file"
+  - label: "Astron ultraviolet logs (III/280 logs, logg)"
+    value: "1 to 21 arcmin"
+    dim: "193 rows; 1975 numbers labelled B1950. 165 of 171 compared lie within 2.5 arcmin under 1975, 15 under the label (all of them SN 1987A, where the two nearly agree)"
+  - label: "Warm IRAS stars and far-infrared sources (J/ApJS/158/139 table5, table6)"
+    value: "16 to 41 arcmin"
+    dim: "41 sources; 1950 numbers labelled J2000"
 reproduce:
   command: "python3 findings/code/wrong-equinox-star-tables/check.py"
   files:
@@ -44,14 +52,22 @@ reproduce:
       label: "Recomputes the counts (Python standard library)"
     - path: findings/code/wrong-equinox-star-tables/chart.csv
       label: "Distance between star and labelled position, up to 300 stars per catalogue"
-  data_inputs: "VizieR tables I/143, II/197 and J/A+AS/89/311 (IDIA mirror and China-VO copy) and their archived files (China-VO copy of the CDS archive); SIMBAD (IDIA mirror); the FK4 volume of 1963 as scanned by the Astronomisches Rechen-Institut; the 1991 article as held by NASA ADS. Read 2027-01-01 and 2027-01-02"
+    - path: findings/code/wrong-equinox-star-tables/added_rows.csv
+      label: "All rows of the four tables added on 2027-01-02, with SIMBAD positions"
+    - path: findings/code/wrong-equinox-star-tables/table6_rows.csv
+      label: "The ten rows of J/ApJS/158/139 table6 for which the article names an object, and what was found there"
+    - path: findings/code/wrong-equinox-star-tables/first_region.csv
+      label: "FIRST radio sources (VIII/92) within 1.7 degrees of the field of table6"
+    - path: findings/code/wrong-equinox-star-tables/check_added.py
+      label: "Recomputes the numbers for the added tables"
+  data_inputs: "VizieR tables I/143, II/197 and J/A+AS/89/311 (IDIA mirror and China-VO copy) and their archived files (China-VO copy of the CDS archive); SIMBAD (IDIA mirror); the FK4 volume of 1963 as scanned by the Astronomisches Rechen-Institut; the 1991 article as held by NASA ADS; for the added tables, III/280, J/ApJS/158/139 and VIII/92 (FIRST) at the IDIA mirror, the ReadMe files (China-VO copy), the scanned Astron book of 1994, the arXiv source astro-ph/0503080 and the journal version at the publisher. Read 2027-01-01 and 2027-01-02"
 credit:
-  observed_by: "W. Fricke, A. Kopff and colleagues (FK4); K. Cernis (II/197); Y. Requieme and J. M. Mazurier (Bordeaux radio stars)"
+  observed_by: "W. Fricke, A. Kopff and colleagues (FK4); K. Cernis (II/197); Y. Requieme and J. M. Mazurier (Bordeaux radio stars); A. A. Boyarchuk and colleagues (Astron); W. C. Keel and colleagues (J/ApJS/158/139)"
   measured_by: "The same authors; files prepared with the Astronomical Data Center and the CDS"
   found_by: "Comparison by Tim Swanson (@collectrix), with AI assistance disclosed below."
 data:
-  survey: "VizieR I/143, II/197, J/A+AS/89/311; SIMBAD"
-  release: "As served on 2027-01-01"
+  survey: "VizieR I/143, II/197, J/A+AS/89/311, III/280, J/ApJS/158/139; SIMBAD"
+  release: "As served on 2027-01-01 (III/280 and J/ApJS/158/139: 2027-01-02)"
   usage_rules: "Public catalogues, CDS."
 known_check:
   date: "2027-01-02"
@@ -59,7 +75,7 @@ known_check:
     - "ReadMe files of the three catalogues"
     - "Skydex findings"
     - "Web search"
-  result: "We found no report of these three labels. The ReadMe of I/143 and the title of its table at VizieR give the right equinox; the column names and the shared column description say B1950. The ReadMe of II/197 says B1950. Zenodo, OpenAlex and Crossref were not searched that night, and the main CDS site was not opened."
+  result: "We found no report of the labels of I/143, II/197 and J/A+AS/89/311. The ReadMe of I/143 and the title of its table at VizieR give the right equinox; the column names and the shared column description say B1950. The ReadMe of II/197 says B1950. Zenodo, OpenAlex and Crossref were not searched that night, and the main CDS site was not opened. For III/280 and J/ApJS/158/139, added on 2027-01-02, searches of Skydex, Zenodo, arXiv and Crossref showed no report; NASA ADS and CDS correction pages were not searched."
 reported_to: "not yet"
 viewer: data-plot
 viewer_data:
@@ -159,17 +175,20 @@ viewer_data:
 ---
 
 ## Plain-language summary
-The Earth's axis turns slowly, so the grid of sky coordinates moves by about 50 arcseconds a year along the ecliptic. A star list therefore says for which year its numbers hold, and a database uses that year to bring all lists to the same grid. In three catalogues at VizieR the year is wrong. Betelgeuse ends up 20 arcminutes from its place, Sirius 16, Vega 10 and the black hole binary Cygnus X-1 24.5. The full Moon is 30 arcminutes wide. The printed numbers are good, and with the right year the stars fall where they should.
+The Earth's axis turns slowly, so the grid of sky coordinates moves by about 50 arcseconds a year along the ecliptic. A star list therefore says for which year its numbers hold, and a database uses that year to bring all lists to the same grid. In tables of five catalogues at VizieR the year is wrong. Betelgeuse ends up 20 arcminutes from its place, Sirius 16, Vega 10 and the black hole binary Cygnus X-1 24.5. The full Moon is 30 arcminutes wide. The printed numbers are good, and with the right year the stars fall where they should.
 
 ## How the error arises
 - **I/143, Fourth Fundamental Catalogue.** The archive holds the catalogue for six equinoxes, one file each, from 1950 to 1975. The printed catalogue of 1963 gives two lines per star under the heading "Equinox and epoch 1950.0 and 1975.0", and its page 8 says that the second was computed for equinox and epoch 1975.0. The archive's file list and the title of the table at VizieR give each file its own year, so a careful reader can find it. One column description serves all six files and says B1950. VizieR's columns RAB1950 and DEB1950 follow it in every file, and so do the J2000 positions it computes.
 - **II/197, interstellar extinction towards IC 348 and Per OB2.** The author's own tables, kept in the archive as a TeX file, head the columns α(1950) and δ(1950), and the ReadMe says B1950. VizieR's columns are named RAJ2000 and DEJ2000.
 - **J/A+AS/89/311, optical positions of radio stars.** The article says its positions are for equinox J2000.0. The ReadMe and VizieR say B1950.
+- **III/280, Astron ultraviolet spectra.** The scanned book of 1994 heads the coordinates of its table 4 (stars) with epoch 1975.0 and those of its table 10 (galaxies and clusters) with (1975). The ReadMe and VizieR say "B1950, epoch 1975.0". The numbers fit equinox 1975.
+- **J/ApJS/158/139, tables 5 and 6.** The article (Keel and colleagues 2005, ApJS 158, 139) heads both tables α(1950) and δ(1950), in the journal and in the arXiv version. The ReadMe and VizieR say J2000.
 
 ## Methods
 We took the listed position of every row, moved it to J2000 once from the equinox on the label and once from the other one, and compared both with the star's SIMBAD position, found by its HD, BD, CD or variable-star name. A position counts as right within 10 arcsec (15 for II/197, which is rounded to a second of time) plus 50 years of proper motion.
 
 The three came out of a wider test with the rule written down first: 1,073 VizieR tables with at least ten stars or galaxies that could be checked, 199,379 rows. A table was called wrong when 80% of its rows fit another equinox and fewer than 20% the one on the label.
+The four tables added on 2 January were found in a further pass of the same test over tables not read before; table6, which has no object names, was then checked against the objects that the article names beside its rows.
 
 ## Results
 | Table | Stars | Label | Fits | At the star under the label | At the star under the other |
@@ -178,6 +197,16 @@ The three came out of a wider test with the rule written down first: 1,073 Vizie
 | II/197/table1 | 189 | J2000 | 1950 | 0 of 132 | 109 |
 | J/A+AS/89/311/rad_strs | 221 | B1950 | 2000 | 0 of 207 | 206 |
 | I/143/fk4_1955, 1960, 1965, 1970 | 52 each | B1950 | the year in the name | 0 of 51 each | 51 each |
+| III/280/logs | 159 rows | B1950 | 1975 | 15 of 137 | 134 |
+| III/280/logg | 34 rows | B1950 | 1975 | 0 of 34 | 31 |
+| J/ApJS/158/139/table5 | 10 | J2000 | 1950 | 0 of 10 | 10 |
+| J/ApJS/158/139/table6 | 31 | J2000 | 1950 | 0 of 10 | 9 |
+
+For the added tables "at the star" means within 2.5 arcmin of the SIMBAD position, because III/280 gives positions to 0.1 minute of time and 1 arcminute. For table6 it means within 90 arcsec of the object that the article names. In table5, 7 of 10 lie within 20 arcsec under 1950 and all 10 within 1 arcmin. In III/280 the 15 rows that also fit the label are all SN 1987A, far south, where the two equinoxes differ by only 1.3 arcmin. The rows that miss under both are 53 Tau, lambda Pav (listed 6 arcmin from the star) and a supernova in `logs`, and NGC 224, NGC 3664 and NGC 5195 in `logg`. For NGC 224 the file has declination +21 08 where the book prints +41 08.
+
+For table6 the article names a radio source, a star or a galaxy beside 10 of the 31 sources. Read as 1950 numbers, 9 of the 10 have it at the place: a FIRST radio source for all five rows that mention one (51 and 78 arcsec away in the two rows where the article says 51 and 77), the Mira variable W Herculis (4 arcsec), the quasar 4C +38.41 (22 arcsec) and two Seyfert galaxies with nearly the redshifts the article gives (19 and 5 arcsec). Under J2000 none of these is there. The tenth, a starburst galaxy, we did not find under either.
+
+The 130 objects of III/280 include 49 stars that are already counted in the first three catalogues. With the 41 sources of J/ApJS/158/139 they add 122 objects to the 1,926.
 
 The median distance between the star and the labelled place is 18, 41 and 37 arcminutes in the first three. Read correctly, it is 1.5, 4.8 and 0.4 arcseconds.
 
@@ -196,15 +225,23 @@ We also searched the tables around the true places of Vega, Betelgeuse, Zeta Per
 - 808 of the 1,073 tables fit their label for at least 80% of their rows. Most of the others list galaxies or clusters by names that do not lead to the listed object.
 
 ## Who is affected
-Anyone who matches these tables by VizieR's J2000 position, or converts the columns by their names. The FK4 file for 1950 gives the same stars with the right label. In the other two tables the columns can be used as they are once the equinox is changed: 1950 for II/197 and 2000 for the radio stars.
+Anyone who matches these tables by VizieR's J2000 position, or converts the columns by their names or labels. The FK4 file for 1950 gives the same stars with the right label. In the other tables the columns can be used as they are once the equinox is changed: 1950 for II/197 and for tables 5 and 6 of J/ApJS/158/139, 1975 for III/280, and 2000 for the radio stars. The declination of NGC 224 in III/280 also needs correcting.
 
 ## Limits
-- The count is 1,926 because 19 stars are in two of the catalogues. For 83 rows no SIMBAD position was found by name; they are counted because the label belongs to the whole table.
-- VizieR was read at two mirrors (IDIA and China-VO), which agree, and not at the main site. Cone searches were run for four stars only; the next one got an empty answer and we stopped.
+- The first three catalogues give 1,926 stars because 19 are in two of them. For 83 rows no SIMBAD position was found by name; they are counted because the label belongs to the whole table.
+- VizieR was read at two mirrors (IDIA and China-VO), which agree, and not at the main site; the four added tables were read at the IDIA mirror only. Cone searches were run for four stars only; the next one got an empty answer and we stopped.
 - The article of II/197 could not be opened. The author's TeX tables in the archive say which year is right.
 - The wider test covers tables with names that SIMBAD knows, mostly from papers up to 2001. Others with the same fault may remain.
+- Other tables of III/280 (nebulae, background, comets) carry the same wording. We did not count them: their objects are too wide or have no fixed names for this test.
+- For 21 sources of table6 the article names nothing to compare with; they share the column heading. Radio counts alone would not settle it. A FIRST source lies within 90 arcsec of 7 of the 31 under 1950 (the article found 8), of 3 under J2000, and of 3.6 on average when the 1950 places are shifted by 6 or 12 arcminutes.
+- 22 rows of `logs` were not matched to a SIMBAD object by name.
+- The chart shows the first three catalogues only.
 
 ## Related entries
 On signs and coordinates in catalogue tables: [star catalogues near the equator](https://skydex.org/star-catalogue-equator-signs), [II/215](https://skydex.org/uvby-catalogue-positions) and [Michigan and ultraviolet lists](https://skydex.org/michigan-catalogue-minus-signs). None of them covers the tables here.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: Added four tables with the same kind of fault: III/280 `logs` and `logg`, and J/ApJS/158/139 `table5` and `table6`. The count rises from 1,926 to 2,048 and the title and claim change with it. The earlier tables and numbers are unchanged.
