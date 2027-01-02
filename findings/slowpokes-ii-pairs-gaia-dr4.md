@@ -152,7 +152,7 @@ Two stars that look close together may circle each other, or may lie far apart a
 
 Motion decides: 1,951 of the 1,953 fail on it, half of them by a speed difference above 70 km/s. Only 61 also fail on parallax, and in 1,762 the parallaxes agree within their errors, which are large for such faint stars. Half of the matching pairs differ by less than 0.6 km/s. Some 12 to 24 of them should be unrelated, judging from field stars.
 
-**The whole list.** Gaia tests near and bright pairs more easily. Weighted by printed probability, separation and distance, the share is 57 per cent; other weightings, with brightness or colour, give 55 to 62. A looser test, made afterwards with the list's own distances and motions only, reaches 7,712 of the 10,000 pairs: 55 per cent do not move together.
+**The whole list.** Gaia tests near and bright pairs more easily. Weighted by printed probability, separation and distance, the share is 57 per cent. Other weightings give 55 to 62; those using brightness or colour give 59 to 62. A looser test, made afterwards with the list's own distances and motions only, reaches 7,712 of the 10,000 pairs: 55 per cent do not move together.
 
 ## Checks
 - **Real pairs are not lost.** Among pairs of equal brightness and colour matched to our sample, 18 of 252 fail, where about 24 unrelated ones are expected. Out to 14 arcsec, 367 of 812 equal pairs fail, and counts at 20 to 40 arcsec predict 358. An unseen third star therefore explains few failures.
@@ -174,3 +174,4 @@ The last two checks, the equal pairs beyond 4 arcsec and the rule below were add
 
 - 2 January 2027: In the claim, "For the whole list we estimate 55 to 62 per cent." now reads "The strict test decides 4,263 of the 10,000 sampled pairs, so the share for the whole list is an estimate from weighting and a looser test: 55 to 62 per cent." The numbers are unchanged.
 - 2 January 2027: Added the script and data behind the 55 to 62 per cent range. No number changes.
+- 2 January 2027: "other weightings, with brightness or colour, give 55 to 62" now reads "Other weightings give 55 to 62; those using brightness or colour give 59 to 62". The 55 comes from separation alone. No result changed.
