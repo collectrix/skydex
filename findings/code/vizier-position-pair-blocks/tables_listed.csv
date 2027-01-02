@@ -1,0 +1,735 @@
+table,status
+III/246/catalog,control
+J/AcA/60/295/table1,control
+J/other/RAA/22.H5013/table1,control
+J/A+AS/135/571/table4,control
+J/A+A/594/A27/pszmmf3,control
+VII/80/sources,control
+J/AJ/143/149/knownWR,control
+J/A+A/708/A17/tablea6,control
+J/ApJ/810/85/table1,control
+J/A+A/707/A193/erosat,control
+J/A+A/299/238/table3,control
+J/ApJS/222/5/rois,control
+J/ApJ/738/27/HIIregions,compared
+J/ApJ/905/76/sources,compared
+J/A+A/574/A6/table3,compared
+J/ApJ/960/58/table1,compared
+J/AJ/121/841/table1,compared
+III/140/data,compared
+J/MNRAS/539/265/param,compared
+J/MNRAS/427/1052/table34,compared
+VI/107/tues,compared
+J/AJ/90/2089/table5,compared
+J/other/LAstr/136.58/table1,compared
+J/ApJS/161/147/table3,compared
+J/A+A/542/A3/clusters,no data file
+J/AJ/104/704/table2,compared
+B/psr/psr,compared
+J/MNRAS/349/1059/field,compared
+J/other/PASA/31.24/table1,compared
+J/AZh/62/229/table,compared
+J/ApJS/104/185/table1,compared
+J/other/BSAO/50.115/table1,compared
+J/MNRAS/454/902/scorpio1,compared
+J/MNRAS/485/2312/table,compared
+J/A+A/618/A22/catalog,compared
+J/MNRAS/443/41/table3,compared
+IV/20/data,compared
+IX/6/data,compared
+J/ApJS/217/4/table6,not reached
+J/A+A/677/A21/tess_apo,not reached
+J/ApJS/106/1/table3,compared
+J/ApJ/868/32/members,compared
+J/A+A/467/585/table1,compared
+J/A+AS/127/463/table1,compared
+VII/145/catalog,compared
+J/A+A/668/A13/table2,compared
+J/ApJS/205/1/catalog,compared
+J/A+A/380/441/table3,one system only
+J/ApJS/267/34/table1,not reached
+J/ApJS/67/461/table2,not reached
+J/A+A/464/201/table1,compared
+VII/161/catalog,compared
+J/ApJ/859/L8/table1,compared
+J/ApJ/813/26/rmd,compared
+J/MNRAS/497/2954/table4,not reached
+J/A+A/608/A145/tablea2,compared
+J/AJ/112/2471/table2,compared
+J/A+A/659/A59/table1,not reached
+II/53/catalog,compared
+J/A+A/547/A12/table2,compared
+J/MNRAS/496/2021/param,compared
+J/ApJS/123/219/table3,compared
+J/ApJ/860/65/table1,compared
+J/ApJ/914/127/cepheids,not reached
+II/56/catalog,compared
+V/106/lmxbcat,compared
+VII/112/catalog,control
+J/MNRAS/371/252/tables,no data file
+J/ApJS/227/25/table1,not reached
+J/A+AS/146/407/catalog,no data file
+J/MNRAS/443/3388/table2,compared
+J/A+A/688/A224/table2,not reached
+J/A+A/352/39/table2,compared
+J/A+A/652/A2/tableh1,not reached
+J/ApJ/663/258/table1,compared
+J/A+AS/126/413/table1,compared
+J/ApJS/140/331/table3,compared
+J/A+A/667/A163/table,not reached
+J/A+A/694/A26/table1,compared
+J/A+A/594/A26/pccs143,not reached
+J/PASJ/53/1081/table1,compared
+J/other/LAstr/114.54/table1,compared
+VII/198/hmfile1,one system only
+J/MNRAS/497/L7/pristine,not reached
+V/84/pospn,compared
+VIII/88/esz,compared
+J/ApJ/684/1143/table2,compared
+J/A+AS/99/291/table1,control
+J/MNRAS/493/2438/2bigb,compared
+J/MNRAS/468/250/suppl,compared
+J/other/JApA/25.143/appena,compared
+J/A+AS/58/197/table3,compared
+J/other/PASA/37.29/catalog,compared
+J/MNRAS/504/2420/tablea3,not reached
+J/AJ/127/899/table3,compared
+J/AJ/167/208/table2,not reached
+J/ApJS/241/18/table1,not reached
+J/MNRAS/504/2420/tablea4,not reached
+VII/110A/table3,compared
+J/AJ/154/210/table1,compared
+J/A+A/635/A46/table8,compared
+J/A+A/710/A180/dqso,not reached
+J/A+A/652/A102/catalog,not reached
+J/A+AS/110/81/table2,control
+J/MNRAS/504/2968/tablea4,not reached
+J/ApJ/488/224/table4,compared
+J/A+A/594/A26/pccs030,not reached
+J/AJ/157/12/table5,compared
+J/ApJS/177/255/compact,compared
+J/MNRAS/453/2220/tablea1,compared
+J/MNRAS/468/250/daisy,compared
+J/A+A/403/141/table2a,compared
+J/ApJ/939/32/table1,compared
+J/ApJS/154/585/table4,compared
+J/A+A/584/A92/gccscat,not reached
+J/MNRAS/544/885/ero-g-t,not reached
+J/ApJS/101/259/table4,compared
+J/ApJ/714/1170/rotation,no data file
+J/ApJS/195/14/table3,compared
+J/MNRAS/493/1063/table4,compared
+J/ApJS/263/24/4lacdr3,compared
+J/A+AS/76/205/table4,compared
+J/MNRAS/466/2948/table1,compared
+J/MNRAS/389/285/table1,compared
+J/A+A/581/A39/catalog,one system only
+J/ApJS/267/34/ic10mmb,not reached
+J/ApJS/146/1/table1,compared
+J/MNRAS/455/2216/table2,compared
+J/A+AS/122/463/table15,control
+J/other/RAA/18.146/table2,compared
+J/ApJS/256/13/tableb1,not reached
+J/ApJS/202/4/clumps,compared
+J/A+A/707/A61/catalog,not reached
+VII/209A/cgmw2,not reached
+J/A+A/647/A106/catalog,compared
+J/ApJS/244/28/table1,compared
+J/ApJS/166/567/table1,compared
+VII/13/catalog,compared
+J/AJ/118/1489/sample,compared
+J/A+A/594/A116/hpxspec,compared
+J/ApJS/218/23/table4,not reached
+J/MNRAS/436/718/table1,compared
+J/other/NatAs/3.320/tabled1,not reached
+J/A+A/594/A26/pccs100,not reached
+J/ApJS/276/22/tablea1,not reached
+J/MNRAS/442/3329/table1,compared
+II/243/denis,compared
+J/ApJS/232/18/roi,not reached
+VII/110A/table4,compared
+VIII/58/table1,compared
+J/A+AS/75/67/epol11cm,compared
+VII/68A/globules,compared
+J/A+AS/120/275/table3,compared
+J/A+A/627/A35/members,compared
+J/A+A/391/887/table1,compared
+J/A+AS/43/1/table3,compared
+J/MNRAS/464/1247/table1,compared
+J/A+A/431/565/table3,compared
+J/ApJ/707/283/table1,compared
+J/MNRAS/392/733/table3,compared
+J/ApJ/908/131/table4,not reached
+J/MNRAS/366/267/table1,compared
+J/AJ/143/149/newWR,no data file
+J/ApJS/247/16/magic,compared
+J/MNRAS/235/1313/table,compared
+J/ApJS/280/28/table2,not reached
+J/ApJS/222/5/2fhl,not reached
+J/A+A/594/A26/pccs857,not reached
+J/MNRAS/450/2922/table4,compared
+J/MNRAS/471/770/table3,compared
+J/A+AS/141/123/table1,compared
+J/ApJ/846/160/table1,compared
+J/A+A/440/403/cocd1,no data file
+J/other/RAA/24.I5007/tabled1,not reached
+J/A+A/635/A193/mcdr2,compared
+J/A+A/626/A112/table3,compared
+J/ApJ/702/178/table5,compared
+VII/202/catalog,compared
+J/A+A/595/A22/table1,compared
+J/A+AS/123/507/table3,compared
+J/A+A/533/A134/stars,compared
+III/237A/catalog,compared
+J/MNRAS/372/777/psr,no data file
+V/53A/catalog,control
+J/MNRAS/515/5993/tablea1,not reached
+J/A+A/404/223/table2,compared
+II/287/fields,not reached
+J/AJ/96/1655/table2,compared
+J/MNRAS/436/1465/tablea1,compared
+J/MNRAS/450/2922/table6,compared
+J/MNRAS/416/1844/catalog,compared
+J/A+A/555/A11/stars,no data file
+J/MNRAS/504/2968/tablea3,not reached
+J/MNRAS/478/3693/table2,not reached
+J/ApJ/756/27/table4,not reached
+J/MNRAS/491/3251/table1,not reached
+J/PASJ/56/295/clusters,compared
+J/ApJ/662/224/table2,compared
+J/ApJS/245/6/table1,not reached
+J/A+AS/35/23/table1,compared
+J/A+A/679/A109/gosc,compared
+J/A+A/404/223/table1,compared
+J/A+A/466/481/galaxies,no data file
+J/AJ/122/3155/table4,compared
+J/A+A/284/233/table1,compared
+VIII/35/catalog,compared
+J/MNRAS/379/289/tables,no data file
+J/A+A/415/9/table2,compared
+J/ApJS/89/189/table1,compared
+J/A+A/432/737/catalog,compared
+J/AJ/126/1607/table1,compared
+J/A+AS/101/153/masers,no data file
+J/A+AS/141/123/table2,compared
+VII/195/catalog,compared
+J/A+A/594/A26/pccs217,not reached
+J/ApJS/194/32/hrds,compared
+J/A+A/644/A107/table1,compared
+II/270/files,compared
+J/MNRAS/275/591/main,compared
+J/A+A/646/A104/membersn,compared
+J/AJ/116/469/table1,compared
+J/MNRAS/496/3887/table1,not reached
+III/205/catalog,compared
+J/MNRAS/488/1141/table6,compared
+J/ApJ/933/151/table2,not reached
+J/A+AS/83/539/table2,compared
+J/ApJ/795/108/table2,one system only
+J/ApJS/253/48/cgps_rm,not reached
+J/other/RAA/24.B5009/tablea1,not reached
+III/266/catalog,compared
+J/A+A/597/A30/corogee1,compared
+J/AN/329/609/table1,compared
+J/A+A/653/A87/table3,not reached
+V/106/hmxbcat,compared
+J/A+A/558/A53/catalog,compared
+J/ApJS/81/413/table2a,compared
+J/A+AS/132/211/sest2-1,compared
+J/ApJS/269/49/table2,not reached
+J/ApJ/790/84/table2,compared
+J/A+A/415/9/table1,compared
+J/ApJS/224/8/catalog,not reached
+J/A+A/652/A120/eb-cat,not reached
+J/A+AS/115/285/table1a,compared
+III/2/data,compared
+J/AJ/164/57/table1,not reached
+J/ApJ/728/97/table1,compared
+J/ApJ/580/774/table1,compared
+II/94/supp,control
+J/ApJ/751/55/table2,compared
+J/A+A/522/A79/arcs3,no data file
+J/A+AS/115/283/table1,one system only
+J/ApJ/709/1042/ppne,compared
+J/A+A/587/A61/tablea1,compared
+J/A+A/540/A113/table3,compared
+J/ApJ/861/130/bllac,compared
+J/ApJ/843/40/2hwccat,compared
+J/A+A/543/A156/catal_q2,one system only
+J/A+A/635/A46/table7,compared
+J/MNRAS/335/275/pulsars,no data file
+J/MNRAS/482/5567/table1,not reached
+V/90/table1,compared
+J/A+A/705/A215/tablea1,compared
+J/A+A/594/A26/pccs143e,not reached
+VII/209A/cgmw1,not reached
+J/ApJ/676/184/table1,compared
+J/MNRAS/457/2366/table3,compared
+J/A+A/612/A1/sources,compared
+J/A+A/633/A99/table1,compared
+J/AJ/92/787/table1,compared
+J/other/Ap/64.27/catalog,compared
+J/MNRAS/505/5164/tablea2a,compared
+J/MNRAS/469/1545/tablea1,compared
+J/AZh/84/579/catalog,compared
+J/A+A/700/A61/varcat,not reached
+J/AJ/103/1987/table5,compared
+J/ApJ/846/34/table2,compared
+J/MNRAS/454/2586/tablec1,compared
+J/PAZh/23/931/table2,compared
+J/AJ/136/118/table1,compared
+J/A+A/632/A85/list,compared
+III/168/catalog,compared
+J/A+A/562/A66/table1,compared
+VI/25/nposs,compared
+J/A+A/596/A100/phz,compared
+J/PASJ/60/1297/table2,compared
+J/A+A/675/A89/catalog,not reached
+J/ApJ/719/9/table10,compared
+J/MNRAS/530/2972/catalog,not reached
+J/ApJ/880/141/table1,not reached
+J/ApJS/257/59/table2,not reached
+J/AJ/122/3155/table5,compared
+II/114/catalog,compared
+J/A+A/297/617/table3,compared
+J/PASP/133/L4501/table3,not reached
+J/MNRAS/548/G621/ufgmcat,compared
+VII/210/snrs,compared
+J/ApJ/860/65/table2,compared
+J/AJ/156/18/table5a,compared
+J/MNRAS/458/3341/tab2-12,compared
+VII/221/psczcg,compared
+J/AJ/115/296/table1,compared
+J/ApJS/135/155/table4,compared
+J/A+A/707/A193/rosat,compared
+J/other/RAA/23.I5021/tablea1,not reached
+J/AJ/144/4/catalog,no data file
+J/A+A/171/261/table1,compared
+J/ApJS/107/227/table2,control
+J/MNRAS/487/1462/tablea1,not reached
+J/A+A/352/39/table4,compared
+J/A+A/458/339/table1,compared
+J/other/PASA/42.161/intsamp,not reached
+J/ApJS/155/421/table2,compared
+J/A+A/561/A55/table1,compared
+J/A+A/548/A34/table1,compared
+J/PASJ/52/631/table1,compared
+J/AJ/135/850/table1,compared
+J/MNRAS/339/652/catalog,not reached
+J/A+A/626/A104/table2,compared
+VII/140/vol2,not reached
+VII/92A/catalog,compared
+J/ApJ/923/232/table1,compared
+J/AJ/156/18/table4a,compared
+J/A+A/660/A87/cat6,compared
+J/A+A/624/A8/table1,compared
+VII/5A/catalog,compared
+J/MNRAS/460/923/table1,compared
+J/A+A/689/A148/tablea1,not reached
+II/335/table2,compared
+J/A+A/600/A2/sightlin,compared
+J/MNRAS/450/2122/table1,compared
+J/MNRAS/520/1390/table3,not reached
+J/other/Ap/64.277/catalog,not reached
+J/ApJ/731/119/table5,compared
+J/A+A/679/A109/bess,compared
+J/MNRAS/517/5704/table2,not reached
+J/ApJ/933/151/table4,not reached
+J/A+A/438/769/pms,compared
+J/A+AS/123/115/table1,compared
+J/A+A/594/A26/pccs070,not reached
+J/ApJS/73/781/snr_indx,compared
+J/A+AS/39/379/table3,compared
+J/A+AS/122/463/tab16-17,compared
+J/MNRAS/508/3921/tablea1,not reached
+J/AJ/135/564/BHB,no data file
+J/A+A/709/A12/catalog,not reached
+J/MNRAS/501/5981/tablea1,not reached
+J/MNRAS/499/L111/table1,not reached
+J/A+A/675/A67/vmr,not reached
+J/ApJ/719/9/table9,compared
+J/ApJS/188/405/table2,compared
+J/AJ/158/234/table2,not reached
+J/A+A/638/A85/tablea1,compared
+J/MNRAS/374/399/tables,no data file
+J/ApJS/140/331/table4,compared
+J/A+A/622/A26/sources,compared
+J/ApJ/864/11/table5,compared
+J/AJ/108/268/table1,compared
+J/A+A/299/238/table1,compared
+V/76/table6,compared
+J/A+A/527/A40/arcs2,no data file
+J/ApJ/758/44/table1,compared
+J/AJ/153/252/table2,compared
+J/ApJ/718/587/table4,compared
+J/A+AS/76/317/pn,no data file
+J/A+A/646/A104/clustern,compared
+J/A+AS/90/451/table2,compared
+J/MNRAS/473/849/table1,compared
+J/A+A/585/A12/table1,compared
+J/PASP/137/A4201/cv_300,not reached
+J/ApJS/126/271/nfgs,no data file
+J/MNRAS/465/3011/table2,compared
+J/A+A/677/A134/hmxbcat,compared
+J/A+AS/144/5/table3,compared
+J/ApJS/53/791/table1,compared
+J/other/Nat/631.49/table,not reached
+J/A+A/594/A26/pccs044,not reached
+J/ApJS/232/18/3fhl,not reached
+J/ApJ/820/8/table5,compared
+J/MNRAS/504/2968/tablea2,not reached
+J/MNRAS/361/34/hopcat,not reached
+VII/4A/abell,compared
+J/ApJS/107/239/wsrt,compared
+J/A+A/710/A301/tablea1,compared
+J/A+AS/129/363/table4,compared
+V/123A/cv,compared
+J/A+A/297/617/table1,compared
+J/ApJ/856/152/clusters,no data file
+VII/216/rcw,compared
+J/ApJS/95/457/fields,compared
+J/A+A/489/849/egr,compared
+J/A+A/706/A144/outls10,not reached
+J/ApJ/736/42/tables,compared
+VII/110A/table6,control
+J/ApJS/247/29/table1,not reached
+J/ApJ/954/134/table3,not reached
+J/ApJS/261/32/tablec1,compared
+J/A+A/591/A145/tablea1,compared
+J/ApJ/829/5/table1,compared
+J/ApJ/788/77/dwarfs,no data file
+J/A+A/623/A112/ums,compared
+J/ApJ/886/100/catalog,not reached
+J/A+A/540/A58/clusters,compared
+J/MNRAS/475/1680/catalog,compared
+J/A+A/593/A116/catalog,one system only
+J/ApJS/165/338/table1,compared
+J/A+A/579/A76/table1,compared
+J/A+A/706/A144/wls10,not reached
+J/other/PASA/33.45/frbcat,not reached
+J/A+A/594/A27/psz2,compared
+J/A+A/516/A3/clusters,compared
+J/A+A/275/163/table1,compared
+J/A+A/710/A180/wslq,not reached
+J/ApJ/926/186/table4,not reached
+J/A+A/550/A21/obs,compared
+J/ApJS/186/406/table1,compared
+J/A+A/649/A83/tablee1,not reached
+J/A+A/618/A93/table1,compared
+II/94/main,compared
+J/A+A/640/A1/table1,compared
+J/ApJS/183/46/table5,compared
+J/MNRAS/307/236/table2,compared
+J/A+AS/133/337/table2,compared
+III/40A/data1,compared
+J/A+A/604/A108/apokas14,compared
+J/ApJS/149/365/tables,no data file
+VII/9/catalog,compared
+J/MNRAS/354/305/table2,compared
+J/AJ/141/89/table1,compared
+J/A+A/594/A26/pccs353,not reached
+J/other/RMxAA/37.115/table1,compared
+J/ApJ/697/207/table2,compared
+J/A+A/352/39/table1,compared
+J/other/RAA/18.146/table3,compared
+J/A+A/560/A76/clusters,compared
+VII/50/cosouth,compared
+J/MNRAS/452/2858/NIR,compared
+J/ApJ/856/152/table6,compared
+J/AJ/128/1558/table1,compared
+J/A+A/442/1135/hmxb,no data file
+J/MNRAS/497/L7/lamost,not reached
+VII/68A/darkneb,compared
+V/96/catalog,compared
+J/MNRAS/549/G853/members,not reached
+VII/101A/clusters,control
+J/A+AS/101/551/table1,compared
+J/A+A/422/527/table3,compared
+J/AJ/151/126/table1,compared
+J/A+A/469/807/lmxb,control
+VII/198/cffile1,one system only
+J/AJ/155/256/sample,no data file
+J/ApJ/889/63/table,not reached
+J/ApJ/686/384/irdc,no data file
+J/MNRAS/464/4545/grbcat,compared
+J/A+A/709/A37/blazer1u,not reached
+VII/198/egalf1,compared
+J/AJ/167/208/table4,not reached
+J/A+A/582/A59/tablea8,compared
+J/MNRAS/483/5554/catalog,compared
+III/30A/catalog,compared
+J/AJ/87/1515/table6,compared
+J/ApJ/961/13/table6,not reached
+J/AJ/141/92/table1,compared
+J/MNRAS/490/2219/table1,not reached
+J/ApJS/97/1/table1,compared
+J/other/NatAs/2.387/table1,not reached
+J/A+A/652/A6/12y-mst,not reached
+J/ApJ/884/162/table5,not reached
+V/55/hvcat,compared
+J/A+A/621/A115/velaypop,compared
+J/ApJ/852/49/table1,compared
+J/ApJ/914/28/table4,not reached
+J/A+A/562/A115/sources,no data file
+J/MNRAS/452/715/table2,compared
+J/MNRAS/549/G853/table1,not reached
+J/PASP/103/973/table4,compared
+J/MNRAS/517/257/table,not reached
+J/MNRAS/509/122/table,not reached
+J/ApJS/134/77/table2,compared
+J/MNRAS/520/1073/catalog,not reached
+VII/189/table1,compared
+J/A+AS/127/463/table3,compared
+J/ApJS/177/255/extended,compared
+J/A+A/614/A82/tablec1,compared
+J/ApJS/209/34/table3,not reached
+J/ApJS/123/79/3eg,compared
+J/AJ/167/208/table3,not reached
+J/MNRAS/352/1439/psr,no data file
+J/MNRAS/505/5164/tablea2b,compared
+J/MNRAS/511/1961/table,not reached
+J/ApJS/93/549/table1,compared
+VII/31B/assoc,compared
+J/A+A/405/999/table1,compared
+J/A+A/681/A107/metagaia,not reached
+J/MNRAS/462/3386/table2b,compared
+J/A+A/651/A104/ocs_edr3,not reached
+J/ApJS/227/10/ohdet,compared
+J/AJ/151/52/table2,compared
+J/ApJS/141/157/table2,compared
+J/A+A/652/A6/12y-mstw,not reached
+J/ApJ/756/76/table1,compared
+J/ApJ/488/224/table3,compared
+J/A+A/586/A41/sample,compared
+J/A+A/400/533/table4,compared
+J/ApJS/244/29/table5,not reached
+J/MNRAS/488/2283/table2,compared
+J/MNRAS/504/2420/tablea2,compared
+J/ApJS/209/14/table6,compared
+J/ApJ/712/797/table3,compared
+J/A+A/585/A41/hpxspec,compared
+J/ApJ/763/111/table1,compared
+J/AcA/52/217/fields,compared
+J/A+AS/124/385/table1,compared
+J/MNRAS/462/3386/table2a,compared
+J/ApJS/238/14/sponge,not reached
+J/ApJ/670/1115/results,compared
+J/other/BSAO/40.5/table2,compared
+J/MNRAS/457/2366/table2,compared
+J/ApJ/719/9/table2,compared
+J/A+A/581/A14/psz1v2_1,compared
+J/MNRAS/307/236/table1,compared
+VII/110A/table5,compared
+J/ApJS/241/2/pointings,not reached
+J/MNRAS/489/2030/catv2,compared
+VII/44B/clusters,compared
+J/ApJS/224/8/mwinfo,not reached
+J/ApJ/870/122/stars,not reached
+V/36B/bsc4s,compared
+J/A+A/594/A27/pszmmf1,compared
+J/A+A/638/A21/either,compared
+J/AJ/135/631/table3,compared
+J/AJ/151/52/table3,compared
+J/A+A/455/1165/table1,compared
+J/other/RAA/21.107/table2,not reached
+IX/24/hrifield,compared
+J/ApJS/237/32/catalog,not reached
+J/MNRAS/509/1587/2sxps,compared
+J/ApJS/209/37/table1,not reached
+J/A+AS/104/233/table2,compared
+J/A+AS/145/451/catalog,compared
+VII/198/matfile1,compared
+J/A+A/466/481/table3,compared
+J/AJ/107/751/table2,control
+J/AJ/112/1188/table1,compared
+J/PASP/137/A4201/cv_1000,not reached
+J/ApJS/155/421/table1,compared
+J/MNRAS/497/2954/table2,not reached
+J/ApJS/244/29/fields,not reached
+J/AJ/153/179/variables,no data file
+J/A+A/297/617/table2,compared
+J/A+AS/132/211/onsacat,compared
+J/MNRAS/466/4960/clusters,compared
+J/other/PASA/37.29/pulsar,compared
+J/A+AS/49/715/table3,control
+VIII/91/psz1,compared
+J/A+A/626/A7/comprass,compared
+J/AJ/156/234/table4,compared
+J/A+A/692/A150/sptarget,compared
+J/A+AS/132/211/onsa2-1,compared
+J/ApJ/913/11/lmcand,not reached
+V/73A/catalog,compared
+V/90/table2,compared
+J/ApJS/199/31/lat2,no data file
+J/A+AS/132/211/sest3-2,compared
+J/other/AstBu/72.257/catalog,compared
+J/A+A/673/A114/clustrej,not reached
+VIII/4/radio4c,not reached
+III/258/fbs,compared
+J/A+A/655/A48/tableb1,not reached
+J/ApJS/133/119/table1,compared
+J/other/LAstr/125.54/table1,compared
+J/MNRAS/473/2222/table1,compared
+J/MNRAS/476/4442/table7,compared
+J/ApJ/578/914/table1,compared
+J/A+A/624/A126/tablea1,compared
+J/A+A/594/A26/pccs100e,not reached
+J/A+A/308/573/table1,compared
+J/AZh/71/110/table2,compared
+J/MNRAS/489/3625/table7,not reached
+J/ApJS/249/16/tableb2,not reached
+J/A+A/605/A89/tablea2,compared
+J/ApJS/103/433/table3,compared
+J/A+A/555/A131/table1,compared
+J/A+A/400/903/table5,compared
+J/other/Ap/31.714/table1,compared
+J/MNRAS/321/277/table1,control
+J/AJ/107/2240/table6,compared
+J/A+A/638/A21/cbe,compared
+J/ApJ/722/395/table1,compared
+J/MNRAS/455/3126/table1,compared
+VIII/45/table1,compared
+J/MNRAS/492/2161/table1,not reached
+J/A+A/635/A14/table2,compared
+J/A+A/688/A187/mcxcii,not reached
+J/A+AS/127/463/table2,compared
+J/A+A/544/A18/master,compared
+J/MNRAS/493/2339/table1,compared
+IX/20A/batse,no data file
+J/ApJ/755/21/table1,compared
+J/A+A/505/1049/sources,no data file
+J/MNRAS/396/2367/table2,compared
+VII/156/table1,compared
+J/ApJS/229/28/table1,compared
+J/A+A/558/A137/table5a,compared
+J/A+A/552/A123/catalog,no data file
+J/A+A/400/533/table3,compared
+J/ApJS/145/213/table1,compared
+J/A+AS/106/451/table3,compared
+J/A+A/650/A146/table5,not reached
+J/ApJS/249/16/tablea1,not reached
+J/A+A/708/A199/tablea1,not reached
+J/MNRAS/508/4952/tablea1,not reached
+J/MNRAS/540/2685/catalog,not reached
+J/ApJ/702/178/maser,compared
+III/215/table13,compared
+J/A+A/600/A106/clupar,compared
+J/ApJS/115/59/table5,compared
+J/A+A/274/895/table3,compared
+J/A+AS/122/463/tab2-14,compared
+J/AcA/69/305/cepheids,not reached
+J/A+A/661/A118/table1,compared
+III/148A/table3,compared
+J/AJ/139/59/table1,compared
+J/ApJS/227/10/table2,not reached
+J/ApJS/265/12/table2,not reached
+J/ApJ/738/79/table1,not reached
+J/PASJ/60/1297/table3,compared
+J/MNRAS/444/527/table6,one system only
+J/A+A/579/A80/tablea1,compared
+J/MNRAS/342/1299/table1,compared
+J/ApJS/224/43/table1,not reached
+J/AJ/137/4377/table3,compared
+J/ApJ/892/105/4lac,not reached
+J/AcA/50/1/table1,compared
+II/20A/catalog,compared
+J/ApJS/140/331/table1,compared
+II/243/isoobs,compared
+J/A+A/709/A37/blazeunv,not reached
+J/A+A/291/261/table1,compared
+J/A+A/370/765/table1,compared
+J/MNRAS/518/174/trans,not reached
+J/A+A/635/A45/table1,compared
+J/ApJS/81/413/table1,compared
+J/A+AS/113/325/table1a,control
+J/AJ/90/2089/table1,compared
+J/ApJS/213/1/table1,compared
+J/ApJ/700/597/table3,compared
+J/MNRAS/504/2420/tablea1,not reached
+J/PASJ/60/1297/table5,compared
+J/ApJS/266/36/table3,not reached
+J/other/RAA/24.K5021/table1,compared
+J/MNRAS/488/4905/table2,compared
+J/A+A/668/A13/table4,not reached
+J/AJ/104/704/table1,compared
+J/A+A/542/A110/table1,compared
+VII/7A/ldn,compared
+J/MNRAS/399/1506/table2,compared
+V/81/catalog,compared
+J/ApJ/926/186/table5,not reached
+J/A+A/635/A46/table6,compared
+J/ApJ/871/215/table1,not reached
+V/31A/catalog,compared
+J/MNRAS/468/250/primary,compared
+J/ApJ/703/2177/table4,compared
+VII/274/bzcat5,compared
+J/A+A/674/A23/tabled1,not reached
+III/85/table8,compared
+J/MNRAS/539/223/catalog,not reached
+V/65/kgiants,compared
+J/AJ/104/704/table3,compared
+J/ApJS/110/21/table1,compared
+J/AJ/167/208/table1,not reached
+J/ApJ/933/151/table3,compared
+J/AN/336/70/table1,compared
+J/other/NewA/34.84/table1,compared
+J/MNRAS/472/2990/table1,not reached
+J/A+A/512/A41/table1,compared
+J/A+AS/132/211/sestcat,compared
+J/A+A/352/39/table3,compared
+J/AJ/128/16/table2,compared
+J/MNRAS/424/2832/table3,compared
+J/MNRAS/454/4013/table1,compared
+J/ApJ/818/187/table1,compared
+J/MNRAS/519/5723/rmcat,not reached
+J/ApJS/168/128/survey,no data file
+J/MNRAS/451/4346/tablea1,compared
+III/67A/catalog,compared
+J/A+A/455/971/table2,compared
+J/PASJ/51/791/clouds,no data file
+J/A+A/594/A26/pccs545,not reached
+J/A+A/397/177/table1,compared
+J/PASJ/60/1297/table4,compared
+J/ApJ/721/137/table3,compared
+J/PASP/102/1392/table4,compared
+J/MNRAS/549/G853/rejected,not reached
+J/MNRAS/489/2907/table2,compared
+J/A+A/675/A199/lmxbcat,control
+J/MNRAS/452/2858/spectWR,compared
+J/ApJ/938/100/table3,not reached
+J/MNRAS/504/2420/tablea5,not reached
+J/ApJS/148/97/wmap1,compared
+J/PASP/115/351/table1,compared
+V/84/notpn,compared
+J/ApJS/249/16/tableb1,not reached
+J/MNRAS/497/2954/table1,not reached
+J/MNRAS/502/L90/param,compared
+J/AJ/116/723/tab134,compared
+J/ApJ/919/18/catalog,not reached
+J/MNRAS/510/5623/table4,not reached
+J/A+A/692/A103/table1,compared
+J/ApJS/240/31/table4,not reached
+J/A+A/660/A4/table1,not reached
+J/A+A/594/A27/pszpws,compared
+J/A+A/684/A91/catalog,not reached
+J/A+A/627/A13/table10,compared
+J/ApJ/749/77/abund,no data file
+VII/36/catalog,compared
+J/A+A/539/A51/table5,compared
+J/ApJS/247/44/table2,not reached
+J/AJ/138/1508/table1,compared
+J/ApJS/262/8/targets,not reached
+J/ApJS/235/43/table1,compared
+VII/140/vol1,not reached
+J/A+A/391/887/table2,compared
+J/AcA/51/175/table1,compared
+J/AJ/151/85/table4,compared
+J/MNRAS/328/17/psr,no data file
+J/MNRAS/548/G621/census,not reached
+J/MNRAS/465/3879/table1,compared
+J/ApJ/753/83/sources,no data file
+J/other/AuJPA/14.77/table1,compared
+J/A+A/568/A51/catalog,one system only
+J/A+A/627/A35/centres,compared
+J/A+A/400/939/table4,compared
+J/A+AS/127/463/table4,compared
