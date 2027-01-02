@@ -2,7 +2,7 @@
 id: kepler-host-neighbours-gaia-dr4
 name: "20 of 85 \"Unbound\" Neighbours of Kepler Planet-Candidate Hosts Share Their Distance and Motion; 17 of 82 \"Bound\" Ones Do Not (Gaia DR4)"
 short_description: "Labels from brightness and colour, tested with Gaia distances and motions"
-claim: "Three studies of 2017 and 2018 used brightness and colour to judge whether close neighbours of Kepler planet-candidate hosts are bound to them. Gaia DR4 can test 205 of their 364 neighbours. Of 85 called unbound, 20 have the host's distance and its motion across the sky, 62 do not and 3 are unclear. Of 82 called bound, 60 share both, 17 do not and 5 are unclear. Where both stars have a clean DR4 fit, 6 of 57 called unbound and 20 of 35 called bound share. Within 1 arcsec nearly all testable neighbours share, whatever their label. Earlier Gaia lists already hold 13 of the 20 as companions and 2 of the 17 as unrelated; the labels had not been compared with them. Sharing does not prove that two stars are bound."
+claim: "Three studies of 2017 and 2018 used brightness and colour to judge whether close neighbours of Kepler planet-candidate hosts are bound to them. Gaia DR4 can test 205 of their 364 neighbours. Of 85 called unbound, 20 have the host's distance and its motion across the sky, 62 do not and 3 are unclear. Of 82 called bound, 60 share both, 17 do not and 5 are unclear. Where both stars have a clean DR4 fit, 6 of 57 called unbound and 20 of 35 called bound share. Within 1 arcsec, 48 of 55 testable neighbours share, 29 of 35 called bound and 10 of 11 called unbound. Earlier Gaia lists already hold 13 of the 20 as companions and 2 of the 17 as unrelated; the labels had not been compared with them. Sharing does not prove that two stars are bound."
 claim_type: audit
 kind: catalogue-test
 uat:
@@ -158,3 +158,7 @@ By study, the neighbours called unbound that share are 9 of 17 (Hirsch), 9 of 17
 - At parallaxes below about 0.5 mas the parallax test is weak, and the verdict rests mainly on motion.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: Changed "Within 1 arcsec nearly all testable neighbours share, whatever their label" in the claim to the counts: 48 of 55, 29 of 35 called bound and 10 of 11 called unbound. No result changed.
