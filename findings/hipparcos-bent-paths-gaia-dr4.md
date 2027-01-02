@@ -2,7 +2,7 @@
 id: hipparcos-bent-paths-gaia-dr4
 name: "Gaia DR4 Shows Signs of a Companion for 1,464 of 2,604 Stars Whose Paths Hipparcos Saw Bend"
 short_description: "Most DR4 orbits of these stars, run back to 1991, bend the path the way Hipparcos published"
-claim: "The Hipparcos catalogue (1997) lists 2,622 stars with a bent path across the sky, a sign of an unseen companion, and 1,561 whose positions scattered too much for any model. Gaia DR4 can test 2,604 and 1,528 of them. It gives an orbit, a bent path or a close neighbour at the same distance for 1,464 of the bent ones (56%), against 609 of 2,488 ordinary Hipparcos stars of like brightness, colour and distance (24%). For 716 of the 1,464, Gaia DR3 had no orbit, acceleration or velocity solution. Of 878 DR4 orbits that can be run back to 1991, 757 (86%) bend the path within 45 degrees of the direction Hipparcos published, where chance gives 25%. For the noisy stars the share with a sign is 468 (31%) against 255 of 1,228 (21%), and fainter than magnitude 10 they show no excess (1.8 +- 3.3 percentage points). No sign in DR4 does not prove a star single."
+claim: "The Hipparcos catalogue (1997) lists 2,622 stars with a bent path across the sky, a sign of an unseen companion, and 1,561 whose positions scattered too much for any model. Gaia DR4 can test 2,604 and 1,528 of them. It gives an orbit, a bent path or a close neighbour at the same distance for 1,464 of the bent ones (56%), against 609 of 2,488 stars Hipparcos called single, matched in brightness, colour, distance and number of visits (24%). For 716 of the 1,464, Gaia DR3 had no orbit, acceleration or velocity solution. Of 878 DR4 orbits that can be run back to 1991, 757 (86%) bend the path within 45 degrees of the direction Hipparcos published, where chance gives 25%. For the noisy stars the share with a sign is 468 (31%) against 255 of 1,228 (21%), and fainter than magnitude 10 they show no excess (1.8 +- 3.3 percentage points). No sign in DR4 does not prove a star single."
 claim_type: audit
 kind: catalogue-test
 batch_count: 716
@@ -131,3 +131,7 @@ The excess comes from orbits. In the second matching it is 34.8 +- 1.6 percentag
 - 124 bent-path and 332 noisy stars have no control in the first matching. 51 stars were not matched in DR4 and are not tested.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic, and Freebuff, which ran the first count) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: In the claim, "609 of 2,488 ordinary Hipparcos stars of like brightness, colour and distance" now reads "609 of 2,488 stars Hipparcos called single, matched in brightness, colour, distance and number of visits". The numbers are unchanged.
