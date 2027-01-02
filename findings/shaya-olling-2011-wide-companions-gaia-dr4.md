@@ -158,4 +158,10 @@ So some of the 34 widest pairs that pass may be unrelated neighbours or members 
 - DR4 gives no RUWE for one of the stars in 16 of the 34 pairs counted as wrong motion, so a poor fit would go unnoticed there.
 - We made no new search for companions that the 2011 work missed.
 
+See also: [companions of hot stars, from a 1985 list](https://skydex.org/double-stars-1985-gaia-dr4); [neighbours of Kepler planet-candidate hosts](https://skydex.org/kepler-host-neighbours-gaia-dr4); [SLoWPoKES-II pairs](https://skydex.org/slowpokes-ii-pairs-gaia-dr4); [pairs coded physical in the Washington Double Star Catalog](https://skydex.org/wds-pair-codes-gaia-dr4).
+
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: Added links to related entries. Nothing else changed.

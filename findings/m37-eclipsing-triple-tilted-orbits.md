@@ -125,4 +125,10 @@ The masses are rough. We take 1.65 to 1.95 solar masses for the bright star from
 
 The TESS eclipse times shift by 4.2 +/- 1.2 minutes over the wide orbit, where 2.2 to 3.7 minutes are expected, but they also jump by 3 to 4 minutes between sectors, so they neither support nor contradict the tilt. An earlier timing study by A. Boubée, which used the TESS data and the Gaia orbit of this star, found no clear shift either (doi:10.5281/zenodo.25597508). New spectra and eclipse times good to one minute would test the result. The data do not show how the pair formed.
 
+See also: [a triple star with tilted orbits in Theia 1040](https://skydex.org/theia-1040-eclipsing-triple-tilted-orbits).
+
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic, and Gemini, Google) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: Added a link to the related entry. Nothing else changed.

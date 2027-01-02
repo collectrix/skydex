@@ -5,6 +5,7 @@ short_description: "48 of 123 star pairs called chance alignments in 1985 match;
 claim: "Lindroos (1985) sorted the companions of 247 hot stars (types O and B) into physical companions and chance alignments, mainly from brightness, colour and spectral type. Gaia DR4 can test 187 of the 290. Of 123 called optical (chance alignments), 48 have the same distance and the same motion across the sky as their star, 69 do not and 6 are unclear. Of 60 called physical, 41 share both, 16 do not and 3 are unclear. Where both stars have a clean DR4 fit, 14 of 58 optical and 20 of 27 physical companions share. About 5 of the 48 are expected to share by chance, and sharing does not prove that two stars are bound."
 claim_type: audit
 kind: catalogue-test
+batch_count: 48
 uat:
   - "Visual binary stars"
   - "Early-type stars"
@@ -159,4 +160,10 @@ Why would a brightness test let unrelated stars through? Applying an approximate
 - 103 of the 290 companions were not tested: for 71 the errors are too large, 31 were not matched to a DR4 star that fits in place and brightness, and HD 90972 B has no usable values.
 - HD 141569 was known as a real multiple star before Gaia.
 
+See also: [neighbours of Kepler planet-candidate hosts](https://skydex.org/kepler-host-neighbours-gaia-dr4); [wide companions from a 2011 list](https://skydex.org/shaya-olling-2011-wide-companions-gaia-dr4); [SLoWPoKES-II pairs](https://skydex.org/slowpokes-ii-pairs-gaia-dr4); [pairs coded physical in the Washington Double Star Catalog](https://skydex.org/wds-pair-codes-gaia-dr4).
+
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: Added batch_count: 48, the number of companions called optical in 1985 that share their star's distance and motion. Added links to related entries. Nothing else changed.

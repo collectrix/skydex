@@ -123,4 +123,10 @@ A period close to one year needs care, because the yearly parallax shift has nea
 
 Gaia does not show which of the two bodies on the wide orbit is the eclipsing pair, but the angle is the same either way. Speeds from spectra would give the masses. The third star should also slowly turn the close orbit, so the depth of the eclipses may change over the coming decades.
 
+See also: [a triple star with tilted orbits in M37](https://skydex.org/m37-eclipsing-triple-tilted-orbits).
+
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (including Claude, Anthropic and Gemini, Google) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: Added a link to the related entry. Nothing else changed.

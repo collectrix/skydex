@@ -137,4 +137,10 @@ DR4 can be wrong as well. Baacke (2026) finds that 55 percent of the DR4 orbits 
 
 The counts hold for stars with a DR4 orbit. A missing DR4 orbit does not show that the old one is false: 9 of the 21 stars without one are brighter than magnitude 6, a range Gaia was not designed for. Counting all 21 as misses would still leave 69 percent correct. Goldin and Makarov removed many automatic solutions by hand, so the score is for their published list and says little about the fitting method alone.
 
+See also: [stars whose paths Hipparcos saw bend](https://skydex.org/hipparcos-bent-paths-gaia-dr4); [six published orbit tilts](https://skydex.org/six-published-orbit-tilts-against-gaia-dr4); [single-lined orbits of double-lined binaries](https://skydex.org/gaia-dr4-single-lined-orbits-of-double-lined-stars).
+
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from a large language model (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: Added links to related entries. Nothing else changed.

@@ -106,4 +106,10 @@ Of 81 systems with a ratio below 0.9, a poor goodness of fit flags 26 per cent a
 - Gaia's line width is itself widened by a blend, so the trend with it is partly circular.
 - The published orbits are taken as correct; 10 per cent of the control also falls below 0.9.
 
+See also: [orbits taken from Hipparcos](https://skydex.org/hipparcos-orbits-against-gaia-dr4); [stars whose paths Hipparcos saw bend](https://skydex.org/hipparcos-bent-paths-gaia-dr4); [six published orbit tilts](https://skydex.org/six-published-orbit-tilts-against-gaia-dr4).
+
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: Added links to related entries. Nothing else changed.

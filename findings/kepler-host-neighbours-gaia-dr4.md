@@ -157,8 +157,11 @@ By study, the neighbours called unbound that share are 9 of 17 (Hirsch), 9 of 17
 - The control of equal pairs passed with little room (83 per cent share, against a line of 80 set in advance).
 - At parallaxes below about 0.5 mas the parallax test is weak, and the verdict rests mainly on motion.
 
+See also: [companions of hot stars, from a 1985 list](https://skydex.org/double-stars-1985-gaia-dr4); [wide companions from a 2011 list](https://skydex.org/shaya-olling-2011-wide-companions-gaia-dr4); [SLoWPoKES-II pairs](https://skydex.org/slowpokes-ii-pairs-gaia-dr4); [pairs coded physical in the Washington Double Star Catalog](https://skydex.org/wds-pair-codes-gaia-dr4).
+
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
 
 ## Corrections
 
 - 2 January 2027: Changed "Within 1 arcsec nearly all testable neighbours share, whatever their label" in the claim to the counts: 48 of 55, 29 of 35 called bound and 10 of 11 called unbound. No result changed.
+- 2 January 2027: Added links to related entries. Nothing else changed.

@@ -128,4 +128,10 @@ The companion masses change by 12 percent or less where both values exist. Gaia 
 ## Discussion
 We have not refitted the radial velocities or the Hipparcos-Gaia motions, so we do not know why these tilts are off or whether the published errors are too small in general. Gaia followed these stars for 1690 to 1904 d. HD 225155, HIP 39064 and HD 11131 have longer periods, so Gaia has seen less than one full turn of them. All six are bright stars (G = 6.6 to 8.7), for which Gaia's errors are less well known than for fainter ones. If every visit error is doubled, the disagreements become 36, 3.8, 5.8, 3.3, 3.7 and 3.3 sigma, so all six remain above 3 but only HD 87899 and HD 103459 stay above 5.
 
+See also: [orbits taken from Hipparcos](https://skydex.org/hipparcos-orbits-against-gaia-dr4); [stars whose paths Hipparcos saw bend](https://skydex.org/hipparcos-bent-paths-gaia-dr4); [single-lined orbits of double-lined binaries](https://skydex.org/gaia-dr4-single-lined-orbits-of-double-lined-stars).
+
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (including Claude, Anthropic and Gemini, Google) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: Added links to related entries. Nothing else changed.

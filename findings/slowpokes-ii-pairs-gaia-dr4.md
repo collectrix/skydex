@@ -168,6 +168,8 @@ The last two checks, the equal pairs beyond 4 arcsec and the rule below were add
 - About one pair in five has no usable motion for both stars in DR4, so the share for the whole list is an estimate.
 - Only the main table was tested, not those of very-low-mass stars, white dwarfs and subdwarfs.
 
+See also: [companions of hot stars, from a 1985 list](https://skydex.org/double-stars-1985-gaia-dr4); [neighbours of Kepler planet-candidate hosts](https://skydex.org/kepler-host-neighbours-gaia-dr4); [wide companions from a 2011 list](https://skydex.org/shaya-olling-2011-wide-companions-gaia-dr4); [pairs coded physical in the Washington Double Star Catalog](https://skydex.org/wds-pair-codes-gaia-dr4).
+
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
 
 ## Corrections
@@ -175,3 +177,4 @@ The last two checks, the equal pairs beyond 4 arcsec and the rule below were add
 - 2 January 2027: In the claim, "For the whole list we estimate 55 to 62 per cent." now reads "The strict test decides 4,263 of the 10,000 sampled pairs, so the share for the whole list is an estimate from weighting and a looser test: 55 to 62 per cent." The numbers are unchanged.
 - 2 January 2027: Added the script and data behind the 55 to 62 per cent range. No number changes.
 - 2 January 2027: "other weightings, with brightness or colour, give 55 to 62" now reads "Other weightings give 55 to 62; those using brightness or colour give 59 to 62". The 55 comes from separation alone. No result changed.
+- 2 January 2027: Added links to related entries. Nothing else changed.
