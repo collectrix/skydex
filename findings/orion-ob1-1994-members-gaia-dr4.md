@@ -183,7 +183,7 @@ Counts after the doubtful rows were set aside:
 - A star outside the window is not in the main groups of Orion, but one just beyond it (for example HD 37063, HD 34353 and HD 34240 at 293 to 294 pc) may belong to an outlying group. Kounkel et al. (2018) put the last two in groups.
 - Stars off in motion may be close doubles or may have been thrown out of Orion. They are not counted among the 67.
 - 119 called members were not in the final count: 103 have large errors, a DR4 warning or no DR4 match, and 16 were set aside. The Belt stars epsilon and zeta Ori are among the untested.
-- Of the 67, 15 have no RUWE in DR4. HD 41335 (814 pc, a known double star) rests on a poor parallax and should be treated as open.
+- Of the 67, 15 have no RUWE in DR4. HD 41335 (814 pc, a known double star) rests on a poor parallax and should be treated as open; it is still counted among the 67, and without it the count is 66 of 495.
 - With errors twice as large, 58 of the 67 remain outside. DR4 parallaxes of these members are typically 0.045 mas smaller than in DR3, for a reason we did not find. Shifts of all parallaxes from -0.05 to +0.10 mas give 65 to 71 outside.
 - The list of 1994 was built on an earlier one (Warren and Hesser 1978), whose member table we could not open.
 
@@ -193,3 +193,4 @@ Counts after the doubtful rows were set aside:
 
 - 2 January 2027: Reworded the description of the distance window in Methods, to say that its near edge cuts off part of the association's foreground. No count or result changed.
 - 2 January 2027: Reworded the distance window in the claim in the same way. No count or result changed.
+- 2 January 2027: Added in Limits that HD 41335, to be treated as open, is still counted among the 67, and gave the count without it, 66 of 495. No count or result changed.
